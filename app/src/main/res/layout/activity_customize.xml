@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/previewCard"
+        android:layout_width="match_parent"
+        android:layout_height="240dp"
+        android:layout_margin="16dp"
+        android:background="@drawable/bg_card"
+        android:clipToOutline="true">
+
+        <com.eventcalendar.wallpaper.views.DotCalendarPreviewView
+            android:id="@+id/previewView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:paddingHorizontal="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Shape -->
+            <TextView style="@style/SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/shape" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <RadioGroup
+                    android:id="@+id/shapeGroup"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton android:id="@+id/shapeDot"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:paddingEnd="12dp" android:text="@string/shape_dot"
+                        android:textColor="@color/on_bg" />
+
+                    <RadioButton android:id="@+id/shapeSquare"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:paddingEnd="12dp" android:text="@string/shape_square"
+                        android:textColor="@color/on_bg" />
+
+                    <RadioButton android:id="@+id/shapeRounded"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:paddingEnd="12dp" android:text="@string/shape_rounded"
+                        android:textColor="@color/on_bg" />
+
+                    <RadioButton android:id="@+id/shapeDiamond"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:paddingEnd="12dp" android:text="@string/shape_diamond"
+                        android:textColor="@color/on_bg" />
+
+                    <RadioButton android:id="@+id/shapeHeart"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:paddingEnd="12dp" android:text="@string/shape_heart"
+                        android:textColor="@color/on_bg" />
+
+                    <RadioButton android:id="@+id/shapeStar"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:paddingEnd="12dp" android:text="@string/shape_star"
+                        android:textColor="@color/on_bg" />
+
+                    <RadioButton android:id="@+id/shapeCross"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:paddingEnd="12dp" android:text="@string/shape_cross"
+                        android:textColor="@color/on_bg" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <!-- Theme -->
+            <TextView style="@style/SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/theme" />
+
+            <RadioGroup
+                android:id="@+id/themeGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton android:id="@+id/themeAmoled"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:paddingVertical="8dp" android:text="@string/theme_amoled"
+                    android:textColor="@color/on_bg" />
+
+                <RadioButton android:id="@+id/themeDarkRed"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:paddingVertical="8dp" android:text="@string/theme_dark_red"
+                    android:textColor="@color/on_bg" />
+
+                <RadioButton android:id="@+id/themeMono"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:paddingVertical="8dp" android:text="@string/theme_mono"
+                    android:textColor="@color/on_bg" />
+
+                <RadioButton android:id="@+id/themeWhite"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:paddingVertical="8dp" android:text="@string/theme_white"
+                    android:textColor="@color/on_bg" />
+
+                <RadioButton android:id="@+id/themeNeon"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:paddingVertical="8dp" android:text="@string/theme_neon"
+                    android:textColor="@color/on_bg" />
+
+                <RadioButton android:id="@+id/themeCustom"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:paddingVertical="8dp" android:text="@string/theme_custom"
+                    android:textColor="@color/on_bg" />
+            </RadioGroup>
+
+            <LinearLayout
+                android:id="@+id/customThemeColors"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView style="@style/StatLabel"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/custom_theme_colors" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnColorBg"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:text="@string/color_background" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnColorLived"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:text="@string/color_lived" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnColorRemaining"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:text="@string/color_remaining" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnColorCurrent"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:text="@string/color_current" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnColorText"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:text="@string/color_text" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnColorSecondary"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:text="@string/color_secondary" />
+            </LinearLayout>
+
+            <!-- Text -->
+            <TextView style="@style/SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/text_options" />
+
+            <CheckBox android:id="@+id/cbHideText"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/hide_all_text" android:textColor="@color/on_bg" />
+
+            <CheckBox android:id="@+id/cbPercentage"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/show_percentage" android:textColor="@color/on_bg" />
+
+            <CheckBox android:id="@+id/cbRemaining"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/show_remaining" android:textColor="@color/on_bg" />
+
+            <CheckBox android:id="@+id/cbMotivational"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/show_motivational" android:textColor="@color/on_bg" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:hint="@string/hint_motivational">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/motivationalInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Grid -->
+            <TextView style="@style/SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/grid" />
+
+            <TextView style="@style/StatLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/dot_size" />
+            <SeekBar android:id="@+id/seekDotSize"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView style="@style/StatLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/dot_spacing" />
+            <SeekBar android:id="@+id/seekSpacing"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView android:id="@+id/columnsLabel" style="@style/StatLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/columns_label" />
+            <SeekBar android:id="@+id/seekColumns"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView style="@style/StatLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/remaining_opacity" />
+            <SeekBar android:id="@+id/seekRemainingAlpha"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView style="@style/StatLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/grid_position" />
+            <Spinner android:id="@+id/spinnerPosition"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView style="@style/StatLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/safe_top" />
+            <SeekBar android:id="@+id/seekSafeTop"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView style="@style/StatLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/safe_bottom" />
+            <SeekBar android:id="@+id/seekSafeBottom"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <!-- Position & Zoom -->
+            <TextView style="@style/SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/position" />
+
+            <TextView style="@style/StatLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/zoom" />
+            <SeekBar android:id="@+id/seekZoom"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView style="@style/StatLabel"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/drag_to_position" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/resetPositionButton"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/reset_position" />
+
+            <!-- Timer -->
+            <TextView style="@style/SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/timer" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switchTimer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/show_timer"
+                android:textColor="@color/on_bg" />
+
+            <TextView android:id="@+id/timerLevelLabel" style="@style/StatLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/timer_detail" />
+            <SeekBar android:id="@+id/seekTimerLevel"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switchDragTarget"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/drag_moves_timer"
+                android:textColor="@color/on_bg" />
+
+            <!-- Highlight -->
+            <TextView style="@style/SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/highlight" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switchGlow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/current_glow"
+                android:textColor="@color/on_bg" />
+
+            <TextView style="@style/StatLabel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/current_color" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/colorDefaultButton"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_marginEnd="6dp" android:layout_weight="1"
+                    android:text="@string/use_theme_default" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/customColorButton"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp" android:layout_weight="1"
+                    android:text="@string/custom_highlight" />
+            </LinearLayout>
+
+            <!-- Daily reminder -->
+            <TextView style="@style/SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reminders" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switchReminder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/reminder_enabled"
+                android:textColor="@color/on_bg" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/reminderTimeButton"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/reminder_time" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/doneButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="24dp"
+                android:paddingVertical="14dp"
+                android:text="@string/done" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

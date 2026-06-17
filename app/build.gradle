@@ -1,0 +1,72 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Release signing credentials are kept out of source control. Copy
+// keystore.properties.sample to keystore.properties and fill it in (see README).
+def keystorePropertiesFile = rootProject.file("keystore.properties")
+def keystoreProperties = new Properties()
+def hasKeystore = keystorePropertiesFile.exists()
+if (hasKeystore) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+
+android {
+    namespace 'com.eventcalendar.wallpaper'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.eventcalendar.wallpaper"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        vectorDrawables {
+            useSupportLibrary true
+        }
+    }
+
+    signingConfigs {
+        release {
+            if (hasKeystore) {
+                // storeFile in keystore.properties is relative to the project root.
+                storeFile rootProject.file(keystoreProperties['storeFile'])
+                storePassword keystoreProperties['storePassword']
+                keyAlias keystoreProperties['keyAlias']
+                keyPassword keystoreProperties['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // Only attach the signing config when credentials are present so the
+            // project still configures (e.g. on CI without secrets) without it.
+            if (hasKeystore) {
+                signingConfig signingConfigs.release
+            }
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    testImplementation 'junit:junit:4.13.2'
+    // Real org.json implementation so JSON (de)serialization can be unit tested
+    // on the JVM without an emulator/Robolectric.
+    testImplementation 'org.json:json:20240303'
+}

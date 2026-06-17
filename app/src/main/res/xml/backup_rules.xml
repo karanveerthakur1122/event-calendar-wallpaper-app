@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Auto Backup rules (API 23-30). Using <include> restricts backup to ONLY the
+   listed paths, so the single small settings file is backed up and all
+   regenerable data (caches, shared images) is implicitly left out.
+-->
+<full-backup-content>
+    <include domain="sharedpref" path="event_calendar_prefs.xml" />
+</full-backup-content>

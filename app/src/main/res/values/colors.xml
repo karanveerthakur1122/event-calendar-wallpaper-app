@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg">#FF0A0A0B</color>
+    <color name="surface">#FF161618</color>
+    <color name="surface_variant">#FF1F1F22</color>
+    <color name="on_bg">#FFF2F2F2</color>
+    <color name="on_bg_muted">#FF9A9A9E</color>
+
+    <color name="accent">#FFFF3B30</color>
+    <color name="accent_dim">#33FF3B30</color>
+
+    <color name="outline">#FF2C2C30</color>
+
+    <color name="theme_amoled">#FF000000</color>
+    <color name="theme_dark_red">#FF1A0809</color>
+    <color name="theme_mono">#FF050505</color>
+    <color name="theme_white">#FFFAFAFA</color>
+    <color name="theme_neon">#FF021410</color>
+</resources>

@@ -1,0 +1,4041 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "Preferences & Customize",
+      "x": 0,
+      "y": 0,
+      "width": 1980,
+      "height": 2420,
+      "color": "1"
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_preferencesmanager",
+      "type": "file",
+      "file": "graphify/obsidian/.PreferencesManager().md",
+      "x": 20,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_apply",
+      "type": "file",
+      "file": "graphify/obsidian/.apply().md",
+      "x": 220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_applyto",
+      "type": "file",
+      "file": "graphify/obsidian/.applyTo().md",
+      "x": 420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_attachlisteners",
+      "type": "file",
+      "file": "graphify/obsidian/.attachListeners().md",
+      "x": 20,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "type": "file",
+      "file": "graphify/obsidian/.bindFromPrefs().md",
+      "x": 220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_checkbox",
+      "type": "file",
+      "file": "graphify/obsidian/.checkBox().md",
+      "x": 420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_clamp",
+      "type": "file",
+      "file": "graphify/obsidian/.clamp().md",
+      "x": 20,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_clearcurrentcoloroverride",
+      "type": "file",
+      "file": "graphify/obsidian/.clearCurrentColorOverride().md",
+      "x": 220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_clearoffset",
+      "type": "file",
+      "file": "graphify/obsidian/.clearOffset().md",
+      "x": 420,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_customkey",
+      "type": "file",
+      "file": "graphify/obsidian/.customKey().md",
+      "x": 20,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_ensurenotificationpermission",
+      "type": "file",
+      "file": "graphify/obsidian/.ensureNotificationPermission().md",
+      "x": 220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getcolumns",
+      "type": "file",
+      "file": "graphify/obsidian/.getColumns().md",
+      "x": 420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getcurrentcoloroverride",
+      "type": "file",
+      "file": "graphify/obsidian/.getCurrentColorOverride().md",
+      "x": 20,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getdotsize",
+      "type": "file",
+      "file": "graphify/obsidian/.getDotSize().md",
+      "x": 220,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getdotspacing",
+      "type": "file",
+      "file": "graphify/obsidian/.getDotSpacing().md",
+      "x": 420,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getgridposition",
+      "type": "file",
+      "file": "graphify/obsidian/.getGridPosition().md",
+      "x": 20,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getmotivationaltext",
+      "type": "file",
+      "file": "graphify/obsidian/.getMotivationalText().md",
+      "x": 220,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getnotifyhour",
+      "type": "file",
+      "file": "graphify/obsidian/.getNotifyHour().md",
+      "x": 420,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getnotifyminute",
+      "type": "file",
+      "file": "graphify/obsidian/.getNotifyMinute().md",
+      "x": 20,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getoffsetx",
+      "type": "file",
+      "file": "graphify/obsidian/.getOffsetX().md",
+      "x": 220,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getoffsety",
+      "type": "file",
+      "file": "graphify/obsidian/.getOffsetY().md",
+      "x": 420,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getremainingalpha",
+      "type": "file",
+      "file": "graphify/obsidian/.getRemainingAlpha().md",
+      "x": 20,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getsafebottomoffset",
+      "type": "file",
+      "file": "graphify/obsidian/.getSafeBottomOffset().md",
+      "x": 220,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getsafetopoffset",
+      "type": "file",
+      "file": "graphify/obsidian/.getSafeTopOffset().md",
+      "x": 420,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getscale",
+      "type": "file",
+      "file": "graphify/obsidian/.getScale().md",
+      "x": 20,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getshapetype",
+      "type": "file",
+      "file": "graphify/obsidian/.getShapeType().md",
+      "x": 220,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_hascurrentcoloroverride",
+      "type": "file",
+      "file": "graphify/obsidian/.hasCurrentColorOverride().md",
+      "x": 420,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_isnotifyenabled",
+      "type": "file",
+      "file": "graphify/obsidian/.isNotifyEnabled().md",
+      "x": 20,
+      "y": 800,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_isshowcurrentglow",
+      "type": "file",
+      "file": "graphify/obsidian/.isShowCurrentGlow().md",
+      "x": 220,
+      "y": 800,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_isshowmotivational",
+      "type": "file",
+      "file": "graphify/obsidian/.isShowMotivational().md",
+      "x": 420,
+      "y": 800,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_isshowpercentage",
+      "type": "file",
+      "file": "graphify/obsidian/.isShowPercentage().md",
+      "x": 20,
+      "y": 880,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_isshowremaining",
+      "type": "file",
+      "file": "graphify/obsidian/.isShowRemaining().md",
+      "x": 220,
+      "y": 880,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_isshowtext",
+      "type": "file",
+      "file": "graphify/obsidian/.isShowText().md",
+      "x": 420,
+      "y": 880,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_onpreviewdragged",
+      "type": "file",
+      "file": "graphify/obsidian/.onPreviewDragged().md",
+      "x": 20,
+      "y": 960,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_positionindex",
+      "type": "file",
+      "file": "graphify/obsidian/.positionIndex().md",
+      "x": 220,
+      "y": 960,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_positionvalue",
+      "type": "file",
+      "file": "graphify/obsidian/.positionValue().md",
+      "x": 420,
+      "y": 960,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_raw",
+      "type": "file",
+      "file": "graphify/obsidian/.raw().md",
+      "x": 20,
+      "y": 1040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_seek",
+      "type": "file",
+      "file": "graphify/obsidian/.seek().md",
+      "x": 220,
+      "y": 1040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setcolumns",
+      "type": "file",
+      "file": "graphify/obsidian/.setColumns().md",
+      "x": 420,
+      "y": 1040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setcurrentcoloroverride",
+      "type": "file",
+      "file": "graphify/obsidian/.setCurrentColorOverride().md",
+      "x": 20,
+      "y": 1120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setcustomcolor",
+      "type": "file",
+      "file": "graphify/obsidian/.setCustomColor().md",
+      "x": 220,
+      "y": 1120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setdob",
+      "type": "file",
+      "file": "graphify/obsidian/.setDob().md",
+      "x": 420,
+      "y": 1120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setdotsize",
+      "type": "file",
+      "file": "graphify/obsidian/.setDotSize().md",
+      "x": 20,
+      "y": 1200,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setdotspacing",
+      "type": "file",
+      "file": "graphify/obsidian/.setDotSpacing().md",
+      "x": 220,
+      "y": 1200,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_seteventlistjson",
+      "type": "file",
+      "file": "graphify/obsidian/.setEventListJson().md",
+      "x": 420,
+      "y": 1200,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setgridposition",
+      "type": "file",
+      "file": "graphify/obsidian/.setGridPosition().md",
+      "x": 20,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setmotivationaltext",
+      "type": "file",
+      "file": "graphify/obsidian/.setMotivationalText().md",
+      "x": 220,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setnotifyenabled",
+      "type": "file",
+      "file": "graphify/obsidian/.setNotifyEnabled().md",
+      "x": 420,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setnotifytime",
+      "type": "file",
+      "file": "graphify/obsidian/.setNotifyTime().md",
+      "x": 20,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setoffset",
+      "type": "file",
+      "file": "graphify/obsidian/.setOffset().md",
+      "x": 220,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setonboardingcompleted",
+      "type": "file",
+      "file": "graphify/obsidian/.setOnboardingCompleted().md",
+      "x": 420,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setremainingalpha",
+      "type": "file",
+      "file": "graphify/obsidian/.setRemainingAlpha().md",
+      "x": 20,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setsafebottomoffset",
+      "type": "file",
+      "file": "graphify/obsidian/.setSafeBottomOffset().md",
+      "x": 220,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setsafetopoffset",
+      "type": "file",
+      "file": "graphify/obsidian/.setSafeTopOffset().md",
+      "x": 420,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setscale",
+      "type": "file",
+      "file": "graphify/obsidian/.setScale().md",
+      "x": 20,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setshapetype",
+      "type": "file",
+      "file": "graphify/obsidian/.setShapeType().md",
+      "x": 220,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setshowcurrentglow",
+      "type": "file",
+      "file": "graphify/obsidian/.setShowCurrentGlow().md",
+      "x": 420,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setshowmotivational",
+      "type": "file",
+      "file": "graphify/obsidian/.setShowMotivational().md",
+      "x": 20,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setshowpercentage",
+      "type": "file",
+      "file": "graphify/obsidian/.setShowPercentage().md",
+      "x": 220,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setshowremaining",
+      "type": "file",
+      "file": "graphify/obsidian/.setShowRemaining().md",
+      "x": 420,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setshowtext",
+      "type": "file",
+      "file": "graphify/obsidian/.setShowText().md",
+      "x": 20,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setthemeid",
+      "type": "file",
+      "file": "graphify/obsidian/.setThemeId().md",
+      "x": 220,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setusecustomtheme",
+      "type": "file",
+      "file": "graphify/obsidian/.setUseCustomTheme().md",
+      "x": 420,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_updatecolumnslabel",
+      "type": "file",
+      "file": "graphify/obsidian/.updateColumnsLabel().md",
+      "x": 20,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_updateremindertimelabel",
+      "type": "file",
+      "file": "graphify/obsidian/.updateReminderTimeLabel().md",
+      "x": 220,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity",
+      "type": "file",
+      "file": "graphify/obsidian/CustomizeActivity.md",
+      "x": 420,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager",
+      "type": "file",
+      "file": "graphify/obsidian/PreferencesManager.md",
+      "x": 20,
+      "y": 1840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_storage_preferencesmanager_java",
+      "type": "file",
+      "file": "graphify/obsidian/PreferencesManager.java.md",
+      "x": 220,
+      "y": 1840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "Preview & Interaction",
+      "x": 2060,
+      "y": 0,
+      "width": 1320,
+      "height": 1120,
+      "color": "2"
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_dotcalendarpreviewview",
+      "type": "file",
+      "file": "graphify/obsidian/.DotCalendarPreviewView().md",
+      "x": 2080,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_clamp",
+      "type": "file",
+      "file": "graphify/obsidian/.clamp()_1.md",
+      "x": 2280,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_clamptranslation",
+      "type": "file",
+      "file": "graphify/obsidian/.clampTranslation().md",
+      "x": 2480,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_getrenderconfig",
+      "type": "file",
+      "file": "graphify/obsidian/.getRenderConfig().md",
+      "x": 2080,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_previewactivity_previewactivity_hidesystembars",
+      "type": "file",
+      "file": "graphify/obsidian/.hideSystemBars().md",
+      "x": 2280,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_init",
+      "type": "file",
+      "file": "graphify/obsidian/.init()_1.md",
+      "x": 2480,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_oncreate",
+      "type": "file",
+      "file": "graphify/obsidian/.onCreate().md",
+      "x": 2080,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_previewactivity_previewactivity_oncreate",
+      "type": "file",
+      "file": "graphify/obsidian/.onCreate()_3.md",
+      "x": 2280,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_panlistener_ondoubletap",
+      "type": "file",
+      "file": "graphify/obsidian/.onDoubleTap().md",
+      "x": 2480,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_onoffsetchangelistener_onoffsetdelta",
+      "type": "file",
+      "file": "graphify/obsidian/.onOffsetDelta().md",
+      "x": 2080,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_onresume",
+      "type": "file",
+      "file": "graphify/obsidian/.onResume().md",
+      "x": 2280,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_previewactivity_previewactivity_onresume",
+      "type": "file",
+      "file": "graphify/obsidian/.onResume()_2.md",
+      "x": 2480,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_scalelistener_onscale",
+      "type": "file",
+      "file": "graphify/obsidian/.onScale().md",
+      "x": 2080,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_panlistener_onscroll",
+      "type": "file",
+      "file": "graphify/obsidian/.onScroll().md",
+      "x": 2280,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_ontouchevent",
+      "type": "file",
+      "file": "graphify/obsidian/.onTouchEvent()_1.md",
+      "x": 2480,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_performclick",
+      "type": "file",
+      "file": "graphify/obsidian/.performClick().md",
+      "x": 2080,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "type": "file",
+      "file": "graphify/obsidian/.refresh().md",
+      "x": 2280,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_resettransform",
+      "type": "file",
+      "file": "graphify/obsidian/.resetTransform()_1.md",
+      "x": 2480,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_setinteractive",
+      "type": "file",
+      "file": "graphify/obsidian/.setInteractive().md",
+      "x": 2080,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_setonoffsetchangelistener",
+      "type": "file",
+      "file": "graphify/obsidian/.setOnOffsetChangeListener().md",
+      "x": 2280,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_setpositionediting",
+      "type": "file",
+      "file": "graphify/obsidian/.setPositionEditing().md",
+      "x": 2480,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_setuppositionspinner",
+      "type": "file",
+      "file": "graphify/obsidian/.setupPositionSpinner().md",
+      "x": 2080,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview",
+      "type": "file",
+      "file": "graphify/obsidian/DotCalendarPreviewView.md",
+      "x": 2280,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_views_dotcalendarpreviewview_java",
+      "type": "file",
+      "file": "graphify/obsidian/DotCalendarPreviewView.java.md",
+      "x": 2480,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_onoffsetchangelistener",
+      "type": "file",
+      "file": "graphify/obsidian/OnOffsetChangeListener.md",
+      "x": 2080,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_panlistener",
+      "type": "file",
+      "file": "graphify/obsidian/PanListener.md",
+      "x": 2280,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_previewactivity_previewactivity",
+      "type": "file",
+      "file": "graphify/obsidian/PreviewActivity.md",
+      "x": 2480,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_app_previewactivity_java",
+      "type": "file",
+      "file": "graphify/obsidian/PreviewActivity.java.md",
+      "x": 2080,
+      "y": 800,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_scalelistener",
+      "type": "file",
+      "file": "graphify/obsidian/ScaleListener.md",
+      "x": 2280,
+      "y": 800,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "Event Config Model",
+      "x": 3460,
+      "y": 0,
+      "width": 1100,
+      "height": 1020,
+      "color": "3"
+    },
+    {
+      "id": "n_eventconfig_eventconfig_eventconfig",
+      "type": "file",
+      "file": "graphify/obsidian/.EventConfig().md",
+      "x": 3480,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dashboardactivity_dashboardactivity_buildtitle",
+      "type": "file",
+      "file": "graphify/obsidian/.buildTitle().md",
+      "x": 3680,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dashboardactivity_dashboardactivity_chiplabel",
+      "type": "file",
+      "file": "graphify/obsidian/.chipLabel().md",
+      "x": 3880,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_enumordefault",
+      "type": "file",
+      "file": "graphify/obsidian/.enumOrDefault().md",
+      "x": 3480,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_enumvalue",
+      "type": "file",
+      "file": "graphify/obsidian/.enumValue().md",
+      "x": 3680,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_fromjson",
+      "type": "file",
+      "file": "graphify/obsidian/.fromJson().md",
+      "x": 3880,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_getenddatemillis",
+      "type": "file",
+      "file": "graphify/obsidian/.getEndDateMillis().md",
+      "x": 3480,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_geteventconfig",
+      "type": "file",
+      "file": "graphify/obsidian/.getEventConfig().md",
+      "x": 3680,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_geteventtype",
+      "type": "file",
+      "file": "graphify/obsidian/.getEventType().md",
+      "x": 3880,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_geteventtype",
+      "type": "file",
+      "file": "graphify/obsidian/.getEventType()_1.md",
+      "x": 3480,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_getlifespanyears",
+      "type": "file",
+      "file": "graphify/obsidian/.getLifespanYears().md",
+      "x": 3680,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_getstartdatemillis",
+      "type": "file",
+      "file": "graphify/obsidian/.getStartDateMillis().md",
+      "x": 3880,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_gettitle",
+      "type": "file",
+      "file": "graphify/obsidian/.getTitle().md",
+      "x": 3480,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_getunit",
+      "type": "file",
+      "file": "graphify/obsidian/.getUnit().md",
+      "x": 3680,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getunit",
+      "type": "file",
+      "file": "graphify/obsidian/.getUnit()_1.md",
+      "x": 3880,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_onboardingactivity_onboardingactivity_prefill",
+      "type": "file",
+      "file": "graphify/obsidian/.prefill().md",
+      "x": 3480,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_saveeventconfig",
+      "type": "file",
+      "file": "graphify/obsidian/.saveEventConfig().md",
+      "x": 3680,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_setenddatemillis",
+      "type": "file",
+      "file": "graphify/obsidian/.setEndDateMillis().md",
+      "x": 3880,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_seteventtype",
+      "type": "file",
+      "file": "graphify/obsidian/.setEventType().md",
+      "x": 3480,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_setlifespanyears",
+      "type": "file",
+      "file": "graphify/obsidian/.setLifespanYears().md",
+      "x": 3680,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_setstartdatemillis",
+      "type": "file",
+      "file": "graphify/obsidian/.setStartDateMillis().md",
+      "x": 3880,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_setunit",
+      "type": "file",
+      "file": "graphify/obsidian/.setUnit().md",
+      "x": 3480,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_tojson",
+      "type": "file",
+      "file": "graphify/obsidian/.toJson().md",
+      "x": 3680,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig",
+      "type": "file",
+      "file": "graphify/obsidian/EventConfig.md",
+      "x": 3880,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_model_eventconfig_java",
+      "type": "file",
+      "file": "graphify/obsidian/EventConfig.java.md",
+      "x": 3480,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "label": "Progress & Date Logic",
+      "x": 4640,
+      "y": 0,
+      "width": 1100,
+      "height": 820,
+      "color": "4"
+    },
+    {
+      "id": "n_dateutils_dateutils_dateutils",
+      "type": "file",
+      "file": "graphify/obsidian/.DateUtils().md",
+      "x": 4660,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_progresscalculator_progresscalculator_progresscalculator",
+      "type": "file",
+      "file": "graphify/obsidian/.ProgressCalculator().md",
+      "x": 4860,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_progresscalculator_progresscalculator_build",
+      "type": "file",
+      "file": "graphify/obsidian/.build().md",
+      "x": 5060,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_progresscalculator_progresscalculator_calculate",
+      "type": "file",
+      "file": "graphify/obsidian/.calculate().md",
+      "x": 4660,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_progresscalculator_progresscalculator_calculatecustom",
+      "type": "file",
+      "file": "graphify/obsidian/.calculateCustom().md",
+      "x": 4860,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_progresscalculator_progresscalculator_calculatelife",
+      "type": "file",
+      "file": "graphify/obsidian/.calculateLife().md",
+      "x": 5060,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_progresscalculator_progresscalculator_calculatemonth",
+      "type": "file",
+      "file": "graphify/obsidian/.calculateMonth().md",
+      "x": 4660,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_progresscalculator_progresscalculator_calculateyear",
+      "type": "file",
+      "file": "graphify/obsidian/.calculateYear().md",
+      "x": 4860,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_progresscalculator_progresscalculator_clamppassed",
+      "type": "file",
+      "file": "graphify/obsidian/.clampPassed().md",
+      "x": 5060,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dateutils_dateutils_formatdate",
+      "type": "file",
+      "file": "graphify/obsidian/.formatDate().md",
+      "x": 4660,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dailyreminderreceiver_dailyreminderreceiver_onreceive",
+      "type": "file",
+      "file": "graphify/obsidian/.onReceive().md",
+      "x": 4860,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dateutils_dateutils_toepochmillis",
+      "type": "file",
+      "file": "graphify/obsidian/.toEpochMillis().md",
+      "x": 5060,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dateutils_dateutils_tolocaldate",
+      "type": "file",
+      "file": "graphify/obsidian/.toLocalDate().md",
+      "x": 4660,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dateutils_dateutils_unitplural",
+      "type": "file",
+      "file": "graphify/obsidian/.unitPlural().md",
+      "x": 4860,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_progresscalculator_progresscalculator_unitsbetween",
+      "type": "file",
+      "file": "graphify/obsidian/.unitsBetween().md",
+      "x": 5060,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dailyreminderreceiver_dailyreminderreceiver",
+      "type": "file",
+      "file": "graphify/obsidian/DailyReminderReceiver.md",
+      "x": 4660,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_notification_dailyreminderreceiver_java",
+      "type": "file",
+      "file": "graphify/obsidian/DailyReminderReceiver.java.md",
+      "x": 4860,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dateutils_dateutils",
+      "type": "file",
+      "file": "graphify/obsidian/DateUtils.md",
+      "x": 5060,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_utils_dateutils_java",
+      "type": "file",
+      "file": "graphify/obsidian/DateUtils.java.md",
+      "x": 4660,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_progresscalculator_progresscalculator",
+      "type": "file",
+      "file": "graphify/obsidian/ProgressCalculator.md",
+      "x": 4860,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_logic_progresscalculator_java",
+      "type": "file",
+      "file": "graphify/obsidian/ProgressCalculator.java.md",
+      "x": 5060,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g4",
+      "type": "group",
+      "label": "Theme Config & Colors",
+      "x": 5820,
+      "y": 0,
+      "width": 1100,
+      "height": 820,
+      "color": "5"
+    },
+    {
+      "id": "n_themeconfig_themeconfig_themeconfig",
+      "type": "file",
+      "file": "graphify/obsidian/.ThemeConfig().md",
+      "x": 5840,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_themeconfig_themeconfig_amoledblack",
+      "type": "file",
+      "file": "graphify/obsidian/.amoledBlack().md",
+      "x": 6040,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "type": "file",
+      "file": "graphify/obsidian/.bindCustomColorButton().md",
+      "x": 6240,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_buildthemeconfig",
+      "type": "file",
+      "file": "graphify/obsidian/.buildThemeConfig().md",
+      "x": 5840,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_themeconfig_themeconfig_byid",
+      "type": "file",
+      "file": "graphify/obsidian/.byId().md",
+      "x": 6040,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_themeconfig_themeconfig_cleanwhite",
+      "type": "file",
+      "file": "graphify/obsidian/.cleanWhite().md",
+      "x": 6240,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_themeconfig_themeconfig_custom",
+      "type": "file",
+      "file": "graphify/obsidian/.custom().md",
+      "x": 5840,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_themeconfig_themeconfig_darkred",
+      "type": "file",
+      "file": "graphify/obsidian/.darkRed().md",
+      "x": 6040,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_defaultfor",
+      "type": "file",
+      "file": "graphify/obsidian/.defaultFor().md",
+      "x": 6240,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_dp",
+      "type": "file",
+      "file": "graphify/obsidian/.dp().md",
+      "x": 5840,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getcustomcolor",
+      "type": "file",
+      "file": "graphify/obsidian/.getCustomColor().md",
+      "x": 6040,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getthemeid",
+      "type": "file",
+      "file": "graphify/obsidian/.getThemeId().md",
+      "x": 6240,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_isusecustomtheme",
+      "type": "file",
+      "file": "graphify/obsidian/.isUseCustomTheme().md",
+      "x": 5840,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_themeconfig_themeconfig_monochrome",
+      "type": "file",
+      "file": "graphify/obsidian/.monochrome().md",
+      "x": 6040,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_themeconfig_themeconfig_neon",
+      "type": "file",
+      "file": "graphify/obsidian/.neon().md",
+      "x": 6240,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "type": "file",
+      "file": "graphify/obsidian/.refreshCustomColorSwatches().md",
+      "x": 5840,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_customizeactivity_tintbutton",
+      "type": "file",
+      "file": "graphify/obsidian/.tintButton().md",
+      "x": 6040,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_themeconfig_themeconfig_withcurrentcolor",
+      "type": "file",
+      "file": "graphify/obsidian/.withCurrentColor().md",
+      "x": 6240,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_themeconfig_themeconfig",
+      "type": "file",
+      "file": "graphify/obsidian/ThemeConfig.md",
+      "x": 5840,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_renderer_themeconfig_java",
+      "type": "file",
+      "file": "graphify/obsidian/ThemeConfig.java.md",
+      "x": 6040,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g5",
+      "type": "group",
+      "label": "Dashboard & Color Dialog",
+      "x": 0,
+      "y": 2500,
+      "width": 1100,
+      "height": 820,
+      "color": "6"
+    },
+    {
+      "id": "n_colorpickerdialog_colorpickerdialog_colorpickerdialog",
+      "type": "file",
+      "file": "graphify/obsidian/.ColorPickerDialog().md",
+      "x": 20,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dashboardactivity_dashboardactivity_confirmdelete",
+      "type": "file",
+      "file": "graphify/obsidian/.confirmDelete().md",
+      "x": 220,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerdialog_colorpickerdialog_formathex",
+      "type": "file",
+      "file": "graphify/obsidian/.formatHex().md",
+      "x": 420,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getdob",
+      "type": "file",
+      "file": "graphify/obsidian/.getDob().md",
+      "x": 20,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerdialog_oncolorselected_oncolorselected",
+      "type": "file",
+      "file": "graphify/obsidian/.onColorSelected().md",
+      "x": 220,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dashboardactivity_dashboardactivity_oncreate",
+      "type": "file",
+      "file": "graphify/obsidian/.onCreate()_1.md",
+      "x": 420,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dashboardactivity_dashboardactivity_onresume",
+      "type": "file",
+      "file": "graphify/obsidian/.onResume()_1.md",
+      "x": 20,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dashboardactivity_dashboardactivity_openwallpaperpicker",
+      "type": "file",
+      "file": "graphify/obsidian/.openWallpaperPicker().md",
+      "x": 220,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dashboardactivity_dashboardactivity_savewallpaper",
+      "type": "file",
+      "file": "graphify/obsidian/.saveWallpaper().md",
+      "x": 420,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_setoncolorchangedlistener",
+      "type": "file",
+      "file": "graphify/obsidian/.setOnColorChangedListener().md",
+      "x": 20,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_settitle",
+      "type": "file",
+      "file": "graphify/obsidian/.setTitle().md",
+      "x": 220,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dashboardactivity_dashboardactivity_sharewallpaper",
+      "type": "file",
+      "file": "graphify/obsidian/.shareWallpaper().md",
+      "x": 420,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerdialog_colorpickerdialog_show",
+      "type": "file",
+      "file": "graphify/obsidian/.show().md",
+      "x": 20,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dashboardactivity_dashboardactivity_updatestats",
+      "type": "file",
+      "file": "graphify/obsidian/.updateStats().md",
+      "x": 220,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerdialog_colorpickerdialog",
+      "type": "file",
+      "file": "graphify/obsidian/ColorPickerDialog.md",
+      "x": 420,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_views_colorpickerdialog_java",
+      "type": "file",
+      "file": "graphify/obsidian/ColorPickerDialog.java.md",
+      "x": 20,
+      "y": 2980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dashboardactivity_dashboardactivity",
+      "type": "file",
+      "file": "graphify/obsidian/DashboardActivity.md",
+      "x": 220,
+      "y": 2980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_app_dashboardactivity_java",
+      "type": "file",
+      "file": "graphify/obsidian/DashboardActivity.java.md",
+      "x": 420,
+      "y": 2980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerdialog_oncolorselected",
+      "type": "file",
+      "file": "graphify/obsidian/OnColorSelected.md",
+      "x": 20,
+      "y": 3060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g6",
+      "type": "group",
+      "label": "Event Store & Profiles",
+      "x": 2060,
+      "y": 2500,
+      "width": 1100,
+      "height": 720,
+      "color": "1"
+    },
+    {
+      "id": "n_eventstore_eventstore_eventstore",
+      "type": "file",
+      "file": "graphify/obsidian/.EventStore().md",
+      "x": 2080,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "type": "file",
+      "file": "graphify/obsidian/.buildEventChips().md",
+      "x": 2280,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventstore_eventstore_delete",
+      "type": "file",
+      "file": "graphify/obsidian/.delete().md",
+      "x": 2480,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventstore_eventstore_getactive",
+      "type": "file",
+      "file": "graphify/obsidian/.getActive().md",
+      "x": 2080,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getactiveeventid",
+      "type": "file",
+      "file": "graphify/obsidian/.getActiveEventId().md",
+      "x": 2280,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventstore_eventstore_getall",
+      "type": "file",
+      "file": "graphify/obsidian/.getAll().md",
+      "x": 2480,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventstore_eventstore_getbyid",
+      "type": "file",
+      "file": "graphify/obsidian/.getById().md",
+      "x": 2080,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_geteventlistjson",
+      "type": "file",
+      "file": "graphify/obsidian/.getEventListJson().md",
+      "x": 2280,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_getid",
+      "type": "file",
+      "file": "graphify/obsidian/.getId().md",
+      "x": 2480,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventstore_eventstore_getinstance",
+      "type": "file",
+      "file": "graphify/obsidian/.getInstance().md",
+      "x": 2080,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventstore_eventstore_newid",
+      "type": "file",
+      "file": "graphify/obsidian/.newId().md",
+      "x": 2280,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventstore_eventstore_persist",
+      "type": "file",
+      "file": "graphify/obsidian/.persist().md",
+      "x": 2480,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventstore_eventstore_save",
+      "type": "file",
+      "file": "graphify/obsidian/.save().md",
+      "x": 2080,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventstore_eventstore_setactive",
+      "type": "file",
+      "file": "graphify/obsidian/.setActive().md",
+      "x": 2280,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_setactiveeventid",
+      "type": "file",
+      "file": "graphify/obsidian/.setActiveEventId().md",
+      "x": 2480,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventconfig_eventconfig_setid",
+      "type": "file",
+      "file": "graphify/obsidian/.setId().md",
+      "x": 2080,
+      "y": 2980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventstore_eventstore",
+      "type": "file",
+      "file": "graphify/obsidian/EventStore.md",
+      "x": 2280,
+      "y": 2980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_storage_eventstore_java",
+      "type": "file",
+      "file": "graphify/obsidian/EventStore.java.md",
+      "x": 2480,
+      "y": 2980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g7",
+      "type": "group",
+      "label": "Render Config & Export",
+      "x": 3460,
+      "y": 2500,
+      "width": 1100,
+      "height": 720,
+      "color": "2"
+    },
+    {
+      "id": "n_renderconfig_renderconfig_renderconfig",
+      "type": "file",
+      "file": "graphify/obsidian/.RenderConfig().md",
+      "x": 3480,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_shareutils_shareutils_shareutils",
+      "type": "file",
+      "file": "graphify/obsidian/.ShareUtils().md",
+      "x": 3680,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_renderconfig_renderconfig_applycenteredzoom",
+      "type": "file",
+      "file": "graphify/obsidian/.applyCenteredZoom().md",
+      "x": 3880,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_buildrenderconfig",
+      "type": "file",
+      "file": "graphify/obsidian/.buildRenderConfig().md",
+      "x": 3480,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarpreviewview_dotcalendarpreviewview_ondraw",
+      "type": "file",
+      "file": "graphify/obsidian/.onDraw()_1.md",
+      "x": 3680,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_shareutils_shareutils_renderatscreensize",
+      "type": "file",
+      "file": "graphify/obsidian/.renderAtScreenSize().md",
+      "x": 3880,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_shareutils_shareutils_rendertobitmap",
+      "type": "file",
+      "file": "graphify/obsidian/.renderToBitmap().md",
+      "x": 3480,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_renderconfig_renderconfig_resettransform",
+      "type": "file",
+      "file": "graphify/obsidian/.resetTransform().md",
+      "x": 3680,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_shareutils_shareutils_savelegacy",
+      "type": "file",
+      "file": "graphify/obsidian/.saveLegacy().md",
+      "x": 3880,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_shareutils_shareutils_savetocache",
+      "type": "file",
+      "file": "graphify/obsidian/.saveToCache().md",
+      "x": 3480,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_shareutils_shareutils_savetogallery",
+      "type": "file",
+      "file": "graphify/obsidian/.saveToGallery().md",
+      "x": 3680,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_shareutils_shareutils_saveviamediastore",
+      "type": "file",
+      "file": "graphify/obsidian/.saveViaMediaStore().md",
+      "x": 3880,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_shareutils_shareutils_sharewallpaper",
+      "type": "file",
+      "file": "graphify/obsidian/.shareWallpaper()_1.md",
+      "x": 3480,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_renderconfig_renderconfig",
+      "type": "file",
+      "file": "graphify/obsidian/RenderConfig.md",
+      "x": 3680,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_renderer_renderconfig_java",
+      "type": "file",
+      "file": "graphify/obsidian/RenderConfig.java.md",
+      "x": 3880,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_shareutils_shareutils",
+      "type": "file",
+      "file": "graphify/obsidian/ShareUtils.md",
+      "x": 3480,
+      "y": 2980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_utils_shareutils_java",
+      "type": "file",
+      "file": "graphify/obsidian/ShareUtils.java.md",
+      "x": 3680,
+      "y": 2980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g8",
+      "type": "group",
+      "label": "HSV Color Picker",
+      "x": 4640,
+      "y": 2500,
+      "width": 880,
+      "height": 720,
+      "color": "3"
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_colorpickerview",
+      "type": "file",
+      "file": "graphify/obsidian/.ColorPickerView().md",
+      "x": 4660,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_dp",
+      "type": "file",
+      "file": "graphify/obsidian/.dp()_1.md",
+      "x": 4860,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_getcolor",
+      "type": "file",
+      "file": "graphify/obsidian/.getColor().md",
+      "x": 5060,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_handlevalue",
+      "type": "file",
+      "file": "graphify/obsidian/.handleValue().md",
+      "x": 4660,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_handlewheel",
+      "type": "file",
+      "file": "graphify/obsidian/.handleWheel().md",
+      "x": 4860,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_init",
+      "type": "file",
+      "file": "graphify/obsidian/.init().md",
+      "x": 5060,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_notifychanged",
+      "type": "file",
+      "file": "graphify/obsidian/.notifyChanged().md",
+      "x": 4660,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_oncolorchangedlistener_oncolorchanged",
+      "type": "file",
+      "file": "graphify/obsidian/.onColorChanged().md",
+      "x": 4860,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_ondraw",
+      "type": "file",
+      "file": "graphify/obsidian/.onDraw().md",
+      "x": 5060,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_onsizechanged",
+      "type": "file",
+      "file": "graphify/obsidian/.onSizeChanged().md",
+      "x": 4660,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_ontouchevent",
+      "type": "file",
+      "file": "graphify/obsidian/.onTouchEvent().md",
+      "x": 4860,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_rebuildvalueshader",
+      "type": "file",
+      "file": "graphify/obsidian/.rebuildValueShader().md",
+      "x": 5060,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview_setcolor",
+      "type": "file",
+      "file": "graphify/obsidian/.setColor().md",
+      "x": 4660,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_colorpickerview",
+      "type": "file",
+      "file": "graphify/obsidian/ColorPickerView.md",
+      "x": 4860,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_views_colorpickerview_java",
+      "type": "file",
+      "file": "graphify/obsidian/ColorPickerView.java.md",
+      "x": 5060,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_colorpickerview_oncolorchangedlistener",
+      "type": "file",
+      "file": "graphify/obsidian/OnColorChangedListener.md",
+      "x": 4660,
+      "y": 2980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g9",
+      "type": "group",
+      "label": "Wallpaper Service",
+      "x": 5820,
+      "y": 2500,
+      "width": 880,
+      "height": 720,
+      "color": "4"
+    },
+    {
+      "id": "n_eventwallpaperservice_calendarengine_daychanged",
+      "type": "file",
+      "file": "graphify/obsidian/.dayChanged().md",
+      "x": 5840,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_calendarengine_drawframe",
+      "type": "file",
+      "file": "graphify/obsidian/.drawFrame().md",
+      "x": 6040,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_calendarengine_oncreate",
+      "type": "file",
+      "file": "graphify/obsidian/.onCreate()_4.md",
+      "x": 6240,
+      "y": 2580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_eventwallpaperservice_oncreateengine",
+      "type": "file",
+      "file": "graphify/obsidian/.onCreateEngine().md",
+      "x": 5840,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_calendarengine_ondestroy",
+      "type": "file",
+      "file": "graphify/obsidian/.onDestroy().md",
+      "x": 6040,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_calendarengine_onsharedpreferencechanged",
+      "type": "file",
+      "file": "graphify/obsidian/.onSharedPreferenceChanged().md",
+      "x": 6240,
+      "y": 2660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_calendarengine_onsurfacechanged",
+      "type": "file",
+      "file": "graphify/obsidian/.onSurfaceChanged().md",
+      "x": 5840,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_calendarengine_onsurfacedestroyed",
+      "type": "file",
+      "file": "graphify/obsidian/.onSurfaceDestroyed().md",
+      "x": 6040,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_calendarengine_onvisibilitychanged",
+      "type": "file",
+      "file": "graphify/obsidian/.onVisibilityChanged().md",
+      "x": 6240,
+      "y": 2740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_calendarengine_rebuild",
+      "type": "file",
+      "file": "graphify/obsidian/.rebuild().md",
+      "x": 5840,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_calendarengine_recyclecache",
+      "type": "file",
+      "file": "graphify/obsidian/.recycleCache().md",
+      "x": 6040,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_registerlistener",
+      "type": "file",
+      "file": "graphify/obsidian/.registerListener().md",
+      "x": 6240,
+      "y": 2820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_unregisterlistener",
+      "type": "file",
+      "file": "graphify/obsidian/.unregisterListener().md",
+      "x": 5840,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_calendarengine",
+      "type": "file",
+      "file": "graphify/obsidian/CalendarEngine.md",
+      "x": 6040,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_eventwallpaperservice_eventwallpaperservice",
+      "type": "file",
+      "file": "graphify/obsidian/EventWallpaperService.md",
+      "x": 6240,
+      "y": 2900,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_wallpaper_eventwallpaperservice_java",
+      "type": "file",
+      "file": "graphify/obsidian/EventWallpaperService.java.md",
+      "x": 5840,
+      "y": 2980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g10",
+      "type": "group",
+      "label": "Dot Grid Renderer",
+      "x": 0,
+      "y": 3400,
+      "width": 880,
+      "height": 620,
+      "color": "5"
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_dotcalendarrenderer",
+      "type": "file",
+      "file": "graphify/obsidian/.DotCalendarRenderer().md",
+      "x": 20,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_clampalpha",
+      "type": "file",
+      "file": "graphify/obsidian/.clampAlpha().md",
+      "x": 220,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_drawcross",
+      "type": "file",
+      "file": "graphify/obsidian/.drawCross().md",
+      "x": 420,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_drawdiamond",
+      "type": "file",
+      "file": "graphify/obsidian/.drawDiamond().md",
+      "x": 20,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_drawheart",
+      "type": "file",
+      "file": "graphify/obsidian/.drawHeart().md",
+      "x": 220,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_drawstar",
+      "type": "file",
+      "file": "graphify/obsidian/.drawStar().md",
+      "x": 420,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_drawtext",
+      "type": "file",
+      "file": "graphify/obsidian/.drawText().md",
+      "x": 20,
+      "y": 3640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_ensurelayout",
+      "type": "file",
+      "file": "graphify/obsidian/.ensureLayout().md",
+      "x": 220,
+      "y": 3640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_equalslayout",
+      "type": "file",
+      "file": "graphify/obsidian/.equalsLayout().md",
+      "x": 420,
+      "y": 3640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_newfillpaint",
+      "type": "file",
+      "file": "graphify/obsidian/.newFillPaint().md",
+      "x": 20,
+      "y": 3720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_render",
+      "type": "file",
+      "file": "graphify/obsidian/.render().md",
+      "x": 220,
+      "y": 3720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer_withalpha",
+      "type": "file",
+      "file": "graphify/obsidian/.withAlpha().md",
+      "x": 420,
+      "y": 3720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_dotcalendarrenderer_dotcalendarrenderer",
+      "type": "file",
+      "file": "graphify/obsidian/DotCalendarRenderer.md",
+      "x": 20,
+      "y": 3800,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_renderer_dotcalendarrenderer_java",
+      "type": "file",
+      "file": "graphify/obsidian/DotCalendarRenderer.java.md",
+      "x": 220,
+      "y": 3800,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g11",
+      "type": "group",
+      "label": "Onboarding Flow",
+      "x": 2060,
+      "y": 3400,
+      "width": 880,
+      "height": 620,
+      "color": "6"
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_getinstance",
+      "type": "file",
+      "file": "graphify/obsidian/.getInstance()_1.md",
+      "x": 2080,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_onboardingactivity_onboardingactivity_isfuture",
+      "type": "file",
+      "file": "graphify/obsidian/.isFuture().md",
+      "x": 2280,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_preferencesmanager_preferencesmanager_isonboardingcompleted",
+      "type": "file",
+      "file": "graphify/obsidian/.isOnboardingCompleted().md",
+      "x": 2480,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_onboardingactivity_onboardingactivity_oncontinue",
+      "type": "file",
+      "file": "graphify/obsidian/.onContinue().md",
+      "x": 2080,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_onboardingactivity_onboardingactivity_oncreate",
+      "type": "file",
+      "file": "graphify/obsidian/.onCreate()_2.md",
+      "x": 2280,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_onboardingactivity_datepicked_onpicked",
+      "type": "file",
+      "file": "graphify/obsidian/.onPicked().md",
+      "x": 2480,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_onboardingactivity_onboardingactivity_pickdate",
+      "type": "file",
+      "file": "graphify/obsidian/.pickDate().md",
+      "x": 2080,
+      "y": 3640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_onboardingactivity_onboardingactivity_selectedtype",
+      "type": "file",
+      "file": "graphify/obsidian/.selectedType().md",
+      "x": 2280,
+      "y": 3640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_onboardingactivity_onboardingactivity_toast",
+      "type": "file",
+      "file": "graphify/obsidian/.toast().md",
+      "x": 2480,
+      "y": 3640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_onboardingactivity_onboardingactivity_updatevisibility",
+      "type": "file",
+      "file": "graphify/obsidian/.updateVisibility().md",
+      "x": 2080,
+      "y": 3720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_onboardingactivity_datepicked",
+      "type": "file",
+      "file": "graphify/obsidian/DatePicked.md",
+      "x": 2280,
+      "y": 3720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_onboardingactivity_onboardingactivity",
+      "type": "file",
+      "file": "graphify/obsidian/OnboardingActivity.md",
+      "x": 2480,
+      "y": 3720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_app_onboardingactivity_java",
+      "type": "file",
+      "file": "graphify/obsidian/OnboardingActivity.java.md",
+      "x": 2080,
+      "y": 3800,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g12",
+      "type": "group",
+      "label": "Notification Scheduler",
+      "x": 3460,
+      "y": 3400,
+      "width": 660,
+      "height": 420,
+      "color": "1"
+    },
+    {
+      "id": "n_notificationhelper_notificationhelper_notificationhelper",
+      "type": "file",
+      "file": "graphify/obsidian/.NotificationHelper().md",
+      "x": 3480,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_notificationhelper_notificationhelper_cancel",
+      "type": "file",
+      "file": "graphify/obsidian/.cancel().md",
+      "x": 3680,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_notificationhelper_notificationhelper_ensurechannel",
+      "type": "file",
+      "file": "graphify/obsidian/.ensureChannel().md",
+      "x": 3880,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_notificationhelper_notificationhelper_pendingintent",
+      "type": "file",
+      "file": "graphify/obsidian/.pendingIntent().md",
+      "x": 3480,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_notificationhelper_notificationhelper_schedule",
+      "type": "file",
+      "file": "graphify/obsidian/.schedule().md",
+      "x": 3680,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_notificationhelper_notificationhelper",
+      "type": "file",
+      "file": "graphify/obsidian/NotificationHelper.md",
+      "x": 3880,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_notification_notificationhelper_java",
+      "type": "file",
+      "file": "graphify/obsidian/NotificationHelper.java.md",
+      "x": 3480,
+      "y": 3640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g13",
+      "type": "group",
+      "label": "SeekBar Listener",
+      "x": 4640,
+      "y": 3400,
+      "width": 660,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "n_customizeactivity_simpleseek_simpleseek",
+      "type": "file",
+      "file": "graphify/obsidian/.SimpleSeek().md",
+      "x": 4660,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_simpleseek_onprogresschanged",
+      "type": "file",
+      "file": "graphify/obsidian/.onProgressChanged().md",
+      "x": 4860,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_simpleseek_onstarttrackingtouch",
+      "type": "file",
+      "file": "graphify/obsidian/.onStartTrackingTouch().md",
+      "x": 5060,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_simpleseek_onstoptrackingtouch",
+      "type": "file",
+      "file": "graphify/obsidian/.onStopTrackingTouch().md",
+      "x": 4660,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_app_customizeactivity_java",
+      "type": "file",
+      "file": "graphify/obsidian/CustomizeActivity.java.md",
+      "x": 4860,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_customizeactivity_simpleseek",
+      "type": "file",
+      "file": "graphify/obsidian/SimpleSeek.md",
+      "x": 5060,
+      "y": 3560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g14",
+      "type": "group",
+      "label": "Progress Result",
+      "x": 5820,
+      "y": 3400,
+      "width": 600,
+      "height": 400,
+      "color": "3"
+    },
+    {
+      "id": "n_progressresult_progressresult_progressresult",
+      "type": "file",
+      "file": "graphify/obsidian/.ProgressResult().md",
+      "x": 5840,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_progressresult_progressresult",
+      "type": "file",
+      "file": "graphify/obsidian/ProgressResult.md",
+      "x": 6040,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_logic_progressresult_java",
+      "type": "file",
+      "file": "graphify/obsidian/ProgressResult.java.md",
+      "x": 6240,
+      "y": 3480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g15",
+      "type": "group",
+      "label": "Calendar Unit Enum",
+      "x": 0,
+      "y": 4100,
+      "width": 600,
+      "height": 400,
+      "color": "4"
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_model_calendarunit_java",
+      "type": "file",
+      "file": "graphify/obsidian/CalendarUnit.java.md",
+      "x": 20,
+      "y": 4180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g16",
+      "type": "group",
+      "label": "Event Type Enum",
+      "x": 2060,
+      "y": 4100,
+      "width": 600,
+      "height": 400,
+      "color": "5"
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_model_eventtype_java",
+      "type": "file",
+      "file": "graphify/obsidian/EventType.java.md",
+      "x": 2080,
+      "y": 4180,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g17",
+      "type": "group",
+      "label": "Shape Type Enum",
+      "x": 3460,
+      "y": 4100,
+      "width": 600,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "n_app_src_main_java_com_eventcalendar_wallpaper_model_shapetype_java",
+      "type": "file",
+      "file": "graphify/obsidian/ShapeType.java.md",
+      "x": 3480,
+      "y": 4180,
+      "width": 180,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_app_src_main_java_com_eventcalendar_wallpaper_app_customizeactivity_java_customizeactivity_customizeactivity",
+      "fromNode": "n_app_src_main_java_com_eventcalendar_wallpaper_app_customizeactivity_java",
+      "toNode": "n_customizeactivity_customizeactivity",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_app_src_main_java_com_eventcalendar_wallpaper_app_customizeactivity_java_customizeactivity_simpleseek",
+      "fromNode": "n_app_src_main_java_com_eventcalendar_wallpaper_app_customizeactivity_java",
+      "toNode": "n_customizeactivity_simpleseek",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_oncreate",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_oncreate",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_onresume",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_onresume",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_setuppositionspinner",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_setuppositionspinner",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_bindfromprefs",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_attachlisteners",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_defaultfor",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_defaultfor",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_tintbutton",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_tintbutton",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_onpreviewdragged",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_onpreviewdragged",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_ensurenotificationpermission",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_ensurenotificationpermission",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_updateremindertimelabel",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_updateremindertimelabel",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_updatecolumnslabel",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_updatecolumnslabel",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_apply",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_apply",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_positionindex",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_positionindex",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_positionvalue",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_positionvalue",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_checkbox",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_checkbox",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_seek",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_seek",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_dp",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_dp",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_customizeactivity_customizeactivity_clamp",
+      "fromNode": "n_customizeactivity_customizeactivity",
+      "toNode": "n_customizeactivity_customizeactivity_clamp",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_oncreate_customizeactivity_customizeactivity_setuppositionspinner",
+      "fromNode": "n_customizeactivity_customizeactivity_oncreate",
+      "toNode": "n_customizeactivity_customizeactivity_setuppositionspinner",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_oncreate_customizeactivity_customizeactivity_bindfromprefs",
+      "fromNode": "n_customizeactivity_customizeactivity_oncreate",
+      "toNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_oncreate_customizeactivity_customizeactivity_attachlisteners",
+      "fromNode": "n_customizeactivity_customizeactivity_oncreate",
+      "toNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_oncreate_preferencesmanager_preferencesmanager_getinstance",
+      "fromNode": "n_customizeactivity_customizeactivity_oncreate",
+      "toNode": "n_preferencesmanager_preferencesmanager_getinstance",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_oncreate_dotcalendarpreviewview_dotcalendarpreviewview_setpositionediting",
+      "fromNode": "n_customizeactivity_customizeactivity_oncreate",
+      "toNode": "n_dotcalendarpreviewview_dotcalendarpreviewview_setpositionediting",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_oncreate_dotcalendarpreviewview_dotcalendarpreviewview_setonoffsetchangelistener",
+      "fromNode": "n_customizeactivity_customizeactivity_oncreate",
+      "toNode": "n_dotcalendarpreviewview_dotcalendarpreviewview_setonoffsetchangelistener",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_onresume_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "fromNode": "n_customizeactivity_customizeactivity_onresume",
+      "toNode": "n_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_customizeactivity_customizeactivity_checkbox",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_customizeactivity_customizeactivity_checkbox",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_customizeactivity_customizeactivity_seek",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_customizeactivity_customizeactivity_seek",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_customizeactivity_customizeactivity_updatecolumnslabel",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_customizeactivity_customizeactivity_updatecolumnslabel",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_customizeactivity_customizeactivity_clamp",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_customizeactivity_customizeactivity_clamp",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_customizeactivity_customizeactivity_positionindex",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_customizeactivity_customizeactivity_positionindex",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_customizeactivity_customizeactivity_updateremindertimelabel",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_customizeactivity_customizeactivity_updateremindertimelabel",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_getshapetype",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_getshapetype",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_isusecustomtheme",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_isusecustomtheme",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_getthemeid",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_getthemeid",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_isshowtext",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_isshowtext",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_isshowpercentage",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_isshowpercentage",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_isshowremaining",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_isshowremaining",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_isshowmotivational",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_isshowmotivational",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_getmotivationaltext",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_getmotivationaltext",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_getdotsize",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_getdotsize",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_getdotspacing",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_getdotspacing",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_getcolumns",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_getcolumns",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_getremainingalpha",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_getremainingalpha",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_getsafetopoffset",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_getsafetopoffset",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_getsafebottomoffset",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_getsafebottomoffset",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_getscale",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_getscale",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_getgridposition",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_getgridposition",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_isshowcurrentglow",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_isshowcurrentglow",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindfromprefs_preferencesmanager_preferencesmanager_isnotifyenabled",
+      "fromNode": "n_customizeactivity_customizeactivity_bindfromprefs",
+      "toNode": "n_preferencesmanager_preferencesmanager_isnotifyenabled",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_customizeactivity_customizeactivity_apply",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_customizeactivity_customizeactivity_apply",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_customizeactivity_customizeactivity_checkbox",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_customizeactivity_customizeactivity_checkbox",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_customizeactivity_customizeactivity_seek",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_customizeactivity_customizeactivity_seek",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_customizeactivity_customizeactivity_updatecolumnslabel",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_customizeactivity_customizeactivity_updatecolumnslabel",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_customizeactivity_customizeactivity_ensurenotificationpermission",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_customizeactivity_customizeactivity_ensurenotificationpermission",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_customizeactivity_customizeactivity_updateremindertimelabel",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_customizeactivity_customizeactivity_updateremindertimelabel",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setshapetype",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshapetype",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setusecustomtheme",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setusecustomtheme",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setthemeid",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setthemeid",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setshowtext",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshowtext",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setshowpercentage",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshowpercentage",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setshowremaining",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshowremaining",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setshowmotivational",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshowmotivational",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setdotsize",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setdotsize",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setdotspacing",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setdotspacing",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setcolumns",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setcolumns",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setremainingalpha",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setremainingalpha",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setsafetopoffset",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setsafetopoffset",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setsafebottomoffset",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setsafebottomoffset",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setscale",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setscale",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_clearoffset",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_clearoffset",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setshowcurrentglow",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshowcurrentglow",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_clearcurrentcoloroverride",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_clearcurrentcoloroverride",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_hascurrentcoloroverride",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_hascurrentcoloroverride",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_getcurrentcoloroverride",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_getcurrentcoloroverride",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_buildthemeconfig",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_buildthemeconfig",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_colorpickerdialog_colorpickerdialog_show",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_colorpickerdialog_colorpickerdialog_show",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setcurrentcoloroverride",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setcurrentcoloroverride",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setnotifyenabled",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setnotifyenabled",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_notificationhelper_notificationhelper_schedule",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_notificationhelper_notificationhelper_schedule",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_getnotifyhour",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_getnotifyhour",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_getnotifyminute",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_getnotifyminute",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_notificationhelper_notificationhelper_cancel",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_notificationhelper_notificationhelper_cancel",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_setnotifytime",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_setnotifytime",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_attachlisteners_preferencesmanager_preferencesmanager_isnotifyenabled",
+      "fromNode": "n_customizeactivity_customizeactivity_attachlisteners",
+      "toNode": "n_preferencesmanager_preferencesmanager_isnotifyenabled",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindcustomcolorbutton_customizeactivity_customizeactivity_defaultfor",
+      "fromNode": "n_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "toNode": "n_customizeactivity_customizeactivity_defaultfor",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindcustomcolorbutton_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "fromNode": "n_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "toNode": "n_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindcustomcolorbutton_customizeactivity_customizeactivity_apply",
+      "fromNode": "n_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "toNode": "n_customizeactivity_customizeactivity_apply",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindcustomcolorbutton_themeconfig_themeconfig_amoledblack",
+      "fromNode": "n_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "toNode": "n_themeconfig_themeconfig_amoledblack",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindcustomcolorbutton_preferencesmanager_preferencesmanager_getcustomcolor",
+      "fromNode": "n_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "toNode": "n_preferencesmanager_preferencesmanager_getcustomcolor",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindcustomcolorbutton_colorpickerdialog_colorpickerdialog_show",
+      "fromNode": "n_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "toNode": "n_colorpickerdialog_colorpickerdialog_show",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_bindcustomcolorbutton_preferencesmanager_preferencesmanager_setcustomcolor",
+      "fromNode": "n_customizeactivity_customizeactivity_bindcustomcolorbutton",
+      "toNode": "n_preferencesmanager_preferencesmanager_setcustomcolor",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_refreshcustomcolorswatches_customizeactivity_customizeactivity_tintbutton",
+      "fromNode": "n_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "toNode": "n_customizeactivity_customizeactivity_tintbutton",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_refreshcustomcolorswatches_themeconfig_themeconfig_amoledblack",
+      "fromNode": "n_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "toNode": "n_themeconfig_themeconfig_amoledblack",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_refreshcustomcolorswatches_preferencesmanager_preferencesmanager_getcustomcolor",
+      "fromNode": "n_customizeactivity_customizeactivity_refreshcustomcolorswatches",
+      "toNode": "n_preferencesmanager_preferencesmanager_getcustomcolor",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_tintbutton_customizeactivity_customizeactivity_dp",
+      "fromNode": "n_customizeactivity_customizeactivity_tintbutton",
+      "toNode": "n_customizeactivity_customizeactivity_dp",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_onpreviewdragged_preferencesmanager_preferencesmanager_getscale",
+      "fromNode": "n_customizeactivity_customizeactivity_onpreviewdragged",
+      "toNode": "n_preferencesmanager_preferencesmanager_getscale",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_onpreviewdragged_preferencesmanager_preferencesmanager_getoffsetx",
+      "fromNode": "n_customizeactivity_customizeactivity_onpreviewdragged",
+      "toNode": "n_preferencesmanager_preferencesmanager_getoffsetx",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_onpreviewdragged_preferencesmanager_preferencesmanager_getoffsety",
+      "fromNode": "n_customizeactivity_customizeactivity_onpreviewdragged",
+      "toNode": "n_preferencesmanager_preferencesmanager_getoffsety",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_onpreviewdragged_preferencesmanager_preferencesmanager_setoffset",
+      "fromNode": "n_customizeactivity_customizeactivity_onpreviewdragged",
+      "toNode": "n_preferencesmanager_preferencesmanager_setoffset",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_onpreviewdragged_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "fromNode": "n_customizeactivity_customizeactivity_onpreviewdragged",
+      "toNode": "n_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_updateremindertimelabel_preferencesmanager_preferencesmanager_getnotifyhour",
+      "fromNode": "n_customizeactivity_customizeactivity_updateremindertimelabel",
+      "toNode": "n_preferencesmanager_preferencesmanager_getnotifyhour",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_updateremindertimelabel_preferencesmanager_preferencesmanager_getnotifyminute",
+      "fromNode": "n_customizeactivity_customizeactivity_updateremindertimelabel",
+      "toNode": "n_preferencesmanager_preferencesmanager_getnotifyminute",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_customizeactivity_simpleseek_onprogresschanged",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_customizeactivity_simpleseek_onprogresschanged",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setonboardingcompleted",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setonboardingcompleted",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_saveeventconfig",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_saveeventconfig",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setdob",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setdob",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setshapetype",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshapetype",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setthemeid",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setthemeid",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setshowtext",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshowtext",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setshowpercentage",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshowpercentage",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setshowremaining",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshowremaining",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setshowmotivational",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshowmotivational",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setdotsize",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setdotsize",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setdotspacing",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setdotspacing",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setgridposition",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setgridposition",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setsafetopoffset",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setsafetopoffset",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setsafebottomoffset",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setsafebottomoffset",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setshowcurrentglow",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setshowcurrentglow",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setcurrentcoloroverride",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setcurrentcoloroverride",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_clearcurrentcoloroverride",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_clearcurrentcoloroverride",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setmotivationaltext",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setmotivationaltext",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setcolumns",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setcolumns",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setremainingalpha",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setremainingalpha",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setscale",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setscale",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setoffset",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setoffset",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_clearoffset",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_clearoffset",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setusecustomtheme",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setusecustomtheme",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setcustomcolor",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setcustomcolor",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setnotifyenabled",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setnotifyenabled",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setnotifytime",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setnotifytime",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_seteventlistjson",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_seteventlistjson",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_customizeactivity_apply_preferencesmanager_preferencesmanager_setactiveeventid",
+      "fromNode": "n_customizeactivity_customizeactivity_apply",
+      "toNode": "n_preferencesmanager_preferencesmanager_setactiveeventid",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_customizeactivity_simpleseek_customizeactivity_simpleseek_simpleseek",
+      "fromNode": "n_customizeactivity_simpleseek",
+      "toNode": "n_customizeactivity_simpleseek_simpleseek",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_simpleseek_customizeactivity_simpleseek_onprogresschanged",
+      "fromNode": "n_customizeactivity_simpleseek",
+      "toNode": "n_customizeactivity_simpleseek_onprogresschanged",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_simpleseek_customizeactivity_simpleseek_onstarttrackingtouch",
+      "fromNode": "n_customizeactivity_simpleseek",
+      "toNode": "n_customizeactivity_simpleseek_onstarttrackingtouch",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_customizeactivity_simpleseek_customizeactivity_simpleseek_onstoptrackingtouch",
+      "fromNode": "n_customizeactivity_simpleseek",
+      "toNode": "n_customizeactivity_simpleseek_onstoptrackingtouch",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_app_src_main_java_com_eventcalendar_wallpaper_app_dashboardactivity_java_dashboardactivity_dashboardactivity",
+      "fromNode": "n_app_src_main_java_com_eventcalendar_wallpaper_app_dashboardactivity_java",
+      "toNode": "n_dashboardactivity_dashboardactivity",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_dashboardactivity_dashboardactivity_oncreate",
+      "fromNode": "n_dashboardactivity_dashboardactivity",
+      "toNode": "n_dashboardactivity_dashboardactivity_oncreate",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_dashboardactivity_dashboardactivity_onresume",
+      "fromNode": "n_dashboardactivity_dashboardactivity",
+      "toNode": "n_dashboardactivity_dashboardactivity_onresume",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_dashboardactivity_dashboardactivity_updatestats",
+      "fromNode": "n_dashboardactivity_dashboardactivity",
+      "toNode": "n_dashboardactivity_dashboardactivity_updatestats",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_dashboardactivity_dashboardactivity_buildeventchips",
+      "fromNode": "n_dashboardactivity_dashboardactivity",
+      "toNode": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_dashboardactivity_dashboardactivity_chiplabel",
+      "fromNode": "n_dashboardactivity_dashboardactivity",
+      "toNode": "n_dashboardactivity_dashboardactivity_chiplabel",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_dashboardactivity_dashboardactivity_confirmdelete",
+      "fromNode": "n_dashboardactivity_dashboardactivity",
+      "toNode": "n_dashboardactivity_dashboardactivity_confirmdelete",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_dashboardactivity_dashboardactivity_buildtitle",
+      "fromNode": "n_dashboardactivity_dashboardactivity",
+      "toNode": "n_dashboardactivity_dashboardactivity_buildtitle",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_dashboardactivity_dashboardactivity_openwallpaperpicker",
+      "fromNode": "n_dashboardactivity_dashboardactivity",
+      "toNode": "n_dashboardactivity_dashboardactivity_openwallpaperpicker",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_dashboardactivity_dashboardactivity_sharewallpaper",
+      "fromNode": "n_dashboardactivity_dashboardactivity",
+      "toNode": "n_dashboardactivity_dashboardactivity_sharewallpaper",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_dashboardactivity_dashboardactivity_savewallpaper",
+      "fromNode": "n_dashboardactivity_dashboardactivity",
+      "toNode": "n_dashboardactivity_dashboardactivity_savewallpaper",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_oncreate_dashboardactivity_dashboardactivity_openwallpaperpicker",
+      "fromNode": "n_dashboardactivity_dashboardactivity_oncreate",
+      "toNode": "n_dashboardactivity_dashboardactivity_openwallpaperpicker",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_oncreate_dashboardactivity_dashboardactivity_sharewallpaper",
+      "fromNode": "n_dashboardactivity_dashboardactivity_oncreate",
+      "toNode": "n_dashboardactivity_dashboardactivity_sharewallpaper",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_oncreate_dashboardactivity_dashboardactivity_savewallpaper",
+      "fromNode": "n_dashboardactivity_dashboardactivity_oncreate",
+      "toNode": "n_dashboardactivity_dashboardactivity_savewallpaper",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_oncreate_preferencesmanager_preferencesmanager_getinstance",
+      "fromNode": "n_dashboardactivity_dashboardactivity_oncreate",
+      "toNode": "n_preferencesmanager_preferencesmanager_getinstance",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_onresume_dashboardactivity_dashboardactivity_updatestats",
+      "fromNode": "n_dashboardactivity_dashboardactivity_onresume",
+      "toNode": "n_dashboardactivity_dashboardactivity_updatestats",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_onresume_dashboardactivity_dashboardactivity_buildeventchips",
+      "fromNode": "n_dashboardactivity_dashboardactivity_onresume",
+      "toNode": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_onresume_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "fromNode": "n_dashboardactivity_dashboardactivity_onresume",
+      "toNode": "n_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_updatestats_dashboardactivity_dashboardactivity_buildtitle",
+      "fromNode": "n_dashboardactivity_dashboardactivity_updatestats",
+      "toNode": "n_dashboardactivity_dashboardactivity_buildtitle",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_updatestats_dashboardactivity_dashboardactivity_buildeventchips",
+      "fromNode": "n_dashboardactivity_dashboardactivity_updatestats",
+      "toNode": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_updatestats_dashboardactivity_dashboardactivity_confirmdelete",
+      "fromNode": "n_dashboardactivity_dashboardactivity_updatestats",
+      "toNode": "n_dashboardactivity_dashboardactivity_confirmdelete",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_updatestats_eventstore_eventstore_getactive",
+      "fromNode": "n_dashboardactivity_dashboardactivity_updatestats",
+      "toNode": "n_eventstore_eventstore_getactive",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_updatestats_progresscalculator_progresscalculator_calculate",
+      "fromNode": "n_dashboardactivity_dashboardactivity_updatestats",
+      "toNode": "n_progresscalculator_progresscalculator_calculate",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_updatestats_preferencesmanager_preferencesmanager_getdob",
+      "fromNode": "n_dashboardactivity_dashboardactivity_updatestats",
+      "toNode": "n_preferencesmanager_preferencesmanager_getdob",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_buildeventchips_dashboardactivity_dashboardactivity_chiplabel",
+      "fromNode": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "toNode": "n_dashboardactivity_dashboardactivity_chiplabel",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_buildeventchips_dashboardactivity_dashboardactivity_confirmdelete",
+      "fromNode": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "toNode": "n_dashboardactivity_dashboardactivity_confirmdelete",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_buildeventchips_eventstore_eventstore_getall",
+      "fromNode": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "toNode": "n_eventstore_eventstore_getall",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_buildeventchips_eventconfig_eventconfig_getid",
+      "fromNode": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "toNode": "n_eventconfig_eventconfig_getid",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_buildeventchips_eventstore_eventstore_getactive",
+      "fromNode": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "toNode": "n_eventstore_eventstore_getactive",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_buildeventchips_colorpickerview_colorpickerview_getcolor",
+      "fromNode": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "toNode": "n_colorpickerview_colorpickerview_getcolor",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_buildeventchips_eventstore_eventstore_setactive",
+      "fromNode": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "toNode": "n_eventstore_eventstore_setactive",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_buildeventchips_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "fromNode": "n_dashboardactivity_dashboardactivity_buildeventchips",
+      "toNode": "n_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_chiplabel_dashboardactivity_dashboardactivity_buildtitle",
+      "fromNode": "n_dashboardactivity_dashboardactivity_chiplabel",
+      "toNode": "n_dashboardactivity_dashboardactivity_buildtitle",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_confirmdelete_colorpickerdialog_colorpickerdialog_show",
+      "fromNode": "n_dashboardactivity_dashboardactivity_confirmdelete",
+      "toNode": "n_colorpickerdialog_colorpickerdialog_show",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_confirmdelete_eventconfig_eventconfig_settitle",
+      "fromNode": "n_dashboardactivity_dashboardactivity_confirmdelete",
+      "toNode": "n_eventconfig_eventconfig_settitle",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_confirmdelete_eventstore_eventstore_delete",
+      "fromNode": "n_dashboardactivity_dashboardactivity_confirmdelete",
+      "toNode": "n_eventstore_eventstore_delete",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_confirmdelete_eventconfig_eventconfig_getid",
+      "fromNode": "n_dashboardactivity_dashboardactivity_confirmdelete",
+      "toNode": "n_eventconfig_eventconfig_getid",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_confirmdelete_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "fromNode": "n_dashboardactivity_dashboardactivity_confirmdelete",
+      "toNode": "n_dotcalendarpreviewview_dotcalendarpreviewview_refresh",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_buildtitle_preferencesmanager_preferencesmanager_geteventtype",
+      "fromNode": "n_dashboardactivity_dashboardactivity_buildtitle",
+      "toNode": "n_preferencesmanager_preferencesmanager_geteventtype",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_buildtitle_eventconfig_eventconfig_gettitle",
+      "fromNode": "n_dashboardactivity_dashboardactivity_buildtitle",
+      "toNode": "n_eventconfig_eventconfig_gettitle",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_openwallpaperpicker_colorpickerdialog_colorpickerdialog_show",
+      "fromNode": "n_dashboardactivity_dashboardactivity_openwallpaperpicker",
+      "toNode": "n_colorpickerdialog_colorpickerdialog_show",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_sharewallpaper_colorpickerdialog_colorpickerdialog_show",
+      "fromNode": "n_dashboardactivity_dashboardactivity_sharewallpaper",
+      "toNode": "n_colorpickerdialog_colorpickerdialog_show",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_savewallpaper_shareutils_shareutils_savetogallery",
+      "fromNode": "n_dashboardactivity_dashboardactivity_savewallpaper",
+      "toNode": "n_shareutils_shareutils_savetogallery",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_dashboardactivity_dashboardactivity_savewallpaper_colorpickerdialog_colorpickerdialog_show",
+      "fromNode": "n_dashboardactivity_dashboardactivity_savewallpaper",
+      "toNode": "n_colorpickerdialog_colorpickerdialog_show",
+      "label": "calls [INFERRED]"
+    },
+    {
+      "id": "e_app_src_main_java_com_eventcalendar_wallpaper_app_onboardingactivity_java_onboardingactivity_onboardingactivity",
+      "fromNode": "n_app_src_main_java_com_eventcalendar_wallpaper_app_onboardingactivity_java",
+      "toNode": "n_onboardingactivity_onboardingactivity",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_app_src_main_java_com_eventcalendar_wallpaper_app_onboardingactivity_java_onboardingactivity_datepicked",
+      "fromNode": "n_app_src_main_java_com_eventcalendar_wallpaper_app_onboardingactivity_java",
+      "toNode": "n_onboardingactivity_datepicked",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_onboardingactivity_onboardingactivity_onboardingactivity_onboardingactivity_oncreate",
+      "fromNode": "n_onboardingactivity_onboardingactivity",
+      "toNode": "n_onboardingactivity_onboardingactivity_oncreate",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_onboardingactivity_onboardingactivity_onboardingactivity_onboardingactivity_prefill",
+      "fromNode": "n_onboardingactivity_onboardingactivity",
+      "toNode": "n_onboardingactivity_onboardingactivity_prefill",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_onboardingactivity_onboardingactivity_onboardingactivity_onboardingactivity_updatevisibility",
+      "fromNode": "n_onboardingactivity_onboardingactivity",
+      "toNode": "n_onboardingactivity_onboardingactivity_updatevisibility",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_onboardingactivity_onboardingactivity_onboardingactivity_onboardingactivity_selectedtype",
+      "fromNode": "n_onboardingactivity_onboardingactivity",
+      "toNode": "n_onboardingactivity_onboardingactivity_selectedtype",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_onboardingactivity_onboardingactivity_onboardingactivity_onboardingactivity_oncontinue",
+      "fromNode": "n_onboardingactivity_onboardingactivity",
+      "toNode": "n_onboardingactivity_onboardingactivity_oncontinue",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_onboardingactivity_onboardingactivity_onboardingactivity_onboardingactivity_pickdate",
+      "fromNode": "n_onboardingactivity_onboardingactivity",
+      "toNode": "n_onboardingactivity_onboardingactivity_pickdate",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_onboardingactivity_onboardingactivity_onboardingactivity_onboardingactivity_isfuture",
+      "fromNode": "n_onboardingactivity_onboardingactivity",
+      "toNode": "n_onboardingactivity_onboardingactivity_isfuture",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_onboardingactivity_onboardingactivity_onboardingactivity_onboardingactivity_toast",
+      "fromNode": "n_onboardingactivity_onboardingactivity",
+      "toNode": "n_onboardingactivity_onboardingactivity_toast",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_onboardingactivity_onboardingactivity_oncreate_onboardingactivity_onboardingactivity_updatevisibility",
+      "fromNode": "n_onboardingactivity_onboardingactivity_oncreate",
+      "toNode": "n_onboardingactivity_onboardingactivity_updatevisibility",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_onboardingactivity_onboardingactivity_oncreate_onboardingactivity_onboardingactivity_pickdate",
+      "fromNode": "n_onboardingactivity_onboardingactivity_oncreate",
+      "toNode": "n_onboardingactivity_onboardingactivity_pickdate",
+      "label": "calls [EXTRACTED]"
+    }
+  ]
+}

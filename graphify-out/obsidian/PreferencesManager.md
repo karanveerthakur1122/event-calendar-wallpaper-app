@@ -1,0 +1,88 @@
+---
+source_file: "app\src\main\java\com\eventcalendar\wallpaper\storage\PreferencesManager.java"
+type: "code"
+community: "Preferences & Customize"
+location: "L20"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Preferences_&_Customize
+---
+
+# PreferencesManager
+
+## Connections
+- [[.PreferencesManager()]] - `method` [EXTRACTED]
+- [[.applyTo()]] - `method` [EXTRACTED]
+- [[.buildRenderConfig()]] - `method` [EXTRACTED]
+- [[.buildThemeConfig()]] - `method` [EXTRACTED]
+- [[.clearCurrentColorOverride()]] - `method` [EXTRACTED]
+- [[.clearOffset()]] - `method` [EXTRACTED]
+- [[.customKey()]] - `method` [EXTRACTED]
+- [[.enumValue()]] - `method` [EXTRACTED]
+- [[.getActiveEventId()]] - `method` [EXTRACTED]
+- [[.getColumns()]] - `method` [EXTRACTED]
+- [[.getCurrentColorOverride()]] - `method` [EXTRACTED]
+- [[.getCustomColor()]] - `method` [EXTRACTED]
+- [[.getDob()]] - `method` [EXTRACTED]
+- [[.getDotSize()]] - `method` [EXTRACTED]
+- [[.getDotSpacing()]] - `method` [EXTRACTED]
+- [[.getEventConfig()]] - `method` [EXTRACTED]
+- [[.getEventListJson()]] - `method` [EXTRACTED]
+- [[.getEventType()_1]] - `method` [EXTRACTED]
+- [[.getGridPosition()]] - `method` [EXTRACTED]
+- [[.getInstance()_1]] - `method` [EXTRACTED]
+- [[.getMotivationalText()]] - `method` [EXTRACTED]
+- [[.getNotifyHour()]] - `method` [EXTRACTED]
+- [[.getNotifyMinute()]] - `method` [EXTRACTED]
+- [[.getOffsetX()]] - `method` [EXTRACTED]
+- [[.getOffsetY()]] - `method` [EXTRACTED]
+- [[.getRemainingAlpha()]] - `method` [EXTRACTED]
+- [[.getSafeBottomOffset()]] - `method` [EXTRACTED]
+- [[.getSafeTopOffset()]] - `method` [EXTRACTED]
+- [[.getScale()]] - `method` [EXTRACTED]
+- [[.getShapeType()]] - `method` [EXTRACTED]
+- [[.getThemeId()]] - `method` [EXTRACTED]
+- [[.getUnit()_1]] - `method` [EXTRACTED]
+- [[.hasCurrentColorOverride()]] - `method` [EXTRACTED]
+- [[.isNotifyEnabled()]] - `method` [EXTRACTED]
+- [[.isOnboardingCompleted()]] - `method` [EXTRACTED]
+- [[.isShowCurrentGlow()]] - `method` [EXTRACTED]
+- [[.isShowMotivational()]] - `method` [EXTRACTED]
+- [[.isShowPercentage()]] - `method` [EXTRACTED]
+- [[.isShowRemaining()]] - `method` [EXTRACTED]
+- [[.isShowText()]] - `method` [EXTRACTED]
+- [[.isUseCustomTheme()]] - `method` [EXTRACTED]
+- [[.raw()]] - `method` [EXTRACTED]
+- [[.registerListener()]] - `method` [EXTRACTED]
+- [[.saveEventConfig()]] - `method` [EXTRACTED]
+- [[.setActiveEventId()]] - `method` [EXTRACTED]
+- [[.setColumns()]] - `method` [EXTRACTED]
+- [[.setCurrentColorOverride()]] - `method` [EXTRACTED]
+- [[.setCustomColor()]] - `method` [EXTRACTED]
+- [[.setDob()]] - `method` [EXTRACTED]
+- [[.setDotSize()]] - `method` [EXTRACTED]
+- [[.setDotSpacing()]] - `method` [EXTRACTED]
+- [[.setEventListJson()]] - `method` [EXTRACTED]
+- [[.setGridPosition()]] - `method` [EXTRACTED]
+- [[.setMotivationalText()]] - `method` [EXTRACTED]
+- [[.setNotifyEnabled()]] - `method` [EXTRACTED]
+- [[.setNotifyTime()]] - `method` [EXTRACTED]
+- [[.setOffset()]] - `method` [EXTRACTED]
+- [[.setOnboardingCompleted()]] - `method` [EXTRACTED]
+- [[.setRemainingAlpha()]] - `method` [EXTRACTED]
+- [[.setSafeBottomOffset()]] - `method` [EXTRACTED]
+- [[.setSafeTopOffset()]] - `method` [EXTRACTED]
+- [[.setScale()]] - `method` [EXTRACTED]
+- [[.setShapeType()]] - `method` [EXTRACTED]
+- [[.setShowCurrentGlow()]] - `method` [EXTRACTED]
+- [[.setShowMotivational()]] - `method` [EXTRACTED]
+- [[.setShowPercentage()]] - `method` [EXTRACTED]
+- [[.setShowRemaining()]] - `method` [EXTRACTED]
+- [[.setShowText()]] - `method` [EXTRACTED]
+- [[.setThemeId()]] - `method` [EXTRACTED]
+- [[.setUseCustomTheme()]] - `method` [EXTRACTED]
+- [[.unregisterListener()]] - `method` [EXTRACTED]
+- [[PreferencesManager.java]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Preferences_&_Customize

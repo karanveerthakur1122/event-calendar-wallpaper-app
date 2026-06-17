@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Event Calendar</string>
+    <string name="wallpaper_description">A dot-grid wallpaper that shows your time progress.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Event Calendar Wallpaper</string>
+    <string name="onboarding_subtitle">Turn time into a calendar you can see every day.</string>
+    <string name="choose_type">Choose a calendar</string>
+    <string name="type_life">Life in weeks</string>
+    <string name="type_year">Year progress</string>
+    <string name="type_month">Month progress</string>
+    <string name="type_custom">Custom countdown</string>
+    <string name="hint_dob">Date of birth</string>
+    <string name="hint_title">Event title</string>
+    <string name="hint_start">Start date</string>
+    <string name="hint_end">End date</string>
+    <string name="hint_unit">Count by</string>
+    <string name="pick_date">Pick date</string>
+    <string name="continue_label">Continue</string>
+
+    <!-- Validation -->
+    <string name="err_dob_future">Date of birth cannot be in the future.</string>
+    <string name="err_dob_missing">Please pick your date of birth.</string>
+    <string name="err_dates_missing">Please pick a start and end date.</string>
+    <string name="err_end_before_start">End date must be after the start date.</string>
+    <string name="err_title_missing">Please enter a title.</string>
+
+    <!-- Dashboard -->
+    <string name="set_wallpaper">Set Wallpaper</string>
+    <string name="customize">Customize</string>
+    <string name="share">Share</string>
+    <string name="edit_event">Edit Event</string>
+    <string name="tap_to_preview">Tap preview to view full screen</string>
+    <string name="of_total">of %1$d total</string>
+
+    <!-- Customize -->
+    <string name="shape">Shape</string>
+    <string name="shape_dot">Dot</string>
+    <string name="shape_square">Square</string>
+    <string name="shape_rounded">Rounded</string>
+    <string name="theme">Theme</string>
+    <string name="theme_amoled">AMOLED Black</string>
+    <string name="theme_dark_red">Dark Red</string>
+    <string name="theme_mono">Monochrome</string>
+    <string name="theme_white">Clean White</string>
+    <string name="theme_neon">Neon</string>
+    <string name="text_options">Text</string>
+    <string name="show_percentage">Show percentage</string>
+    <string name="show_remaining">Show remaining count</string>
+    <string name="show_motivational">Show motivational line</string>
+    <string name="hide_all_text">Hide all text</string>
+    <string name="grid">Grid</string>
+    <string name="dot_size">Dot size</string>
+    <string name="dot_spacing">Dot spacing</string>
+    <string name="grid_position">Grid position</string>
+    <string name="pos_center">Center</string>
+    <string name="pos_fullscreen">Full screen</string>
+    <string name="pos_bottom_text">Grid with bottom text</string>
+    <string name="safe_top">Safe top offset</string>
+    <string name="safe_bottom">Safe bottom offset</string>
+    <string name="highlight">Highlight</string>
+    <string name="current_glow">Current unit glow</string>
+    <string name="current_color">Current unit color</string>
+    <string name="use_theme_default">Theme default</string>
+    <string name="done">Done</string>
+
+    <!-- Preview -->
+    <string name="preview_hint">Pinch to zoom, drag to pan, double-tap to reset</string>
+
+    <string name="motivational_default">Make it count.</string>
+
+    <!-- Phase 1: quick wins -->
+    <string name="hint_motivational">Your motivational line</string>
+    <string name="columns_label">Columns</string>
+    <string name="columns_auto">Auto</string>
+    <string name="remaining_opacity">Remaining dot opacity</string>
+
+    <!-- Phase 2: zoom and position -->
+    <string name="position">Position</string>
+    <string name="zoom">Zoom</string>
+    <string name="drag_to_position">Drag the preview above to position the grid</string>
+    <string name="reset_position">Reset position</string>
+
+    <!-- Phase 3: color picker / custom theme -->
+    <string name="theme_custom">Custom</string>
+    <string name="pick_color">Pick a color</string>
+    <string name="color_ok">OK</string>
+    <string name="color_cancel">Cancel</string>
+    <string name="custom_theme_colors">Custom theme colors</string>
+    <string name="color_background">Background</string>
+    <string name="color_lived">Lived / passed</string>
+    <string name="color_remaining">Remaining</string>
+    <string name="color_current">Current</string>
+    <string name="color_text">Text</string>
+    <string name="color_secondary">Secondary text</string>
+    <string name="custom_highlight">Custom color</string>
+
+    <!-- Phase 4: shapes, export, notifications -->
+    <string name="shape_diamond">Diamond</string>
+    <string name="shape_heart">Heart</string>
+    <string name="shape_star">Star</string>
+    <string name="shape_cross">Cross</string>
+    <string name="save_to_gallery">Save to Gallery</string>
+    <string name="saved_to_gallery">Saved to gallery</string>
+    <string name="save_failed">Could not save image</string>
+    <string name="reminders">Daily reminder</string>
+    <string name="reminder_enabled">Daily progress notification</string>
+    <string name="reminder_time">Reminder time</string>
+    <string name="notification_channel_name">Daily Progress</string>
+    <string name="notification_channel_desc">A daily summary of your progress</string>
+
+    <!-- Timer / clock -->
+    <string name="timer">Timer</string>
+    <string name="show_timer">Show date / time</string>
+    <string name="timer_detail">Detail level</string>
+    <string name="timer_level_1">Level 1: Date</string>
+    <string name="timer_level_2">Level 2: HH:MM</string>
+    <string name="timer_level_3">Level 3: HH:MM:SS</string>
+    <string name="timer_level_4">Level 4: HH:MM:SS:cs</string>
+    <string name="timer_level_5">Level 5: Date + HH:MM:SS:ms</string>
+    <string name="drag_moves_timer">Drag moves timer (off = grid)</string>
+
+    <!-- Phase 5: multiple events -->
+    <string name="add_event">+ Add</string>
+    <string name="delete_event">Delete event</string>
+    <string name="delete_event_confirm">Delete this event?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="cant_delete_last">Cannot delete the only event</string>
+
+    <!-- Runtime messages -->
+    <string name="live_wallpaper_unsupported">Live wallpapers are not supported on this device.</string>
+    <string name="share_failed">Could not prepare image to share.</string>
+    <string name="share_chooser_title">Share wallpaper</string>
+    <string name="storage_permission_needed">Storage permission is needed to save to the gallery.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_preview">Wallpaper preview</string>
+    <string name="cd_set_wallpaper">Set as live wallpaper</string>
+    <string name="cd_customize">Customize wallpaper</string>
+    <string name="cd_share">Share wallpaper image</string>
+    <string name="cd_save">Save wallpaper to gallery</string>
+    <string name="cd_edit">Edit current event</string>
+</resources>
